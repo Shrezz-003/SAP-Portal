@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    background-color: #f4fefb; /* Light mint background from your image */
+}
+
+/* Quote styling */
+.quote-container {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.main-quote { font-style: italic; font-size: 22px; color: #333; margin-bottom: 5px; }
+.founder-name { color: #25f547; font-weight: bold; font-size: 14px; }
+
+/* Main Layout: Side Images + Grid */
+.main-layout-container {
+    display: flex;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px;
+    gap: 40px;
+}
+
+/* Left side large images */
+.side-showcase {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 30%;
+}
+
+.large-img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Right side grid container */
+.grid-content {
+    width: 70%;
+}
+
+.grid-title {
+    font-family: 'Times New Roman', serif;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* The 3-column Grid */
+.functionality-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns as per image */
+    gap: 15px;
+}
+
+/* Horizontal Functionality Cards */
+.func-card {
+    background: white;
+    display: flex; /* Aligns image and text side-by-side */
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #444;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    transition: transform 0.2s;
+}
+
+.func-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(37, 245, 71, 0.2);
+}
+
+.func-card img {
+    width: 80px; /* Small square/landscape image on left */
+    height: 60px;
+    border-radius: 6px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.func-card span {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 1000px) {
+    .main-layout-container { flex-direction: column; }
+    .side-showcase, .grid-content { width: 100%; }
+    .functionality-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.dashboard-search {
+    width: 50%;
+    padding: 8px;
+    margin: 5px 0 25px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RTGS / NEFT / IMPS Application</title>
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="../dashboard.css">
+
+    <!-- RTGS Specific CSS -->
+    <link rel="stylesheet" href="rtgs.css">
+</head>
+<body>
+
+<div class="rtgs-wrapper">
+
+    <h2 class="rtgs-title">RTGS / NEFT / IMPS Submit Application</h2>
+
+    <!-- STUDENT INFO -->
+    <div class="rtgs-card student-info">
+        <div>
+            <p><strong>School:</strong> SCSE</p>
+            <p><strong>Student Name:</strong> SHREYAM SHU</p>
+            <p><strong>Program:</strong> B.Tech (CSE)</p>
+            <p><strong>Semester:</strong> 6th</p>
+        </div>
+        <div>
+            <p><strong>Roll No:</strong> 23052518</p>
+            <p><strong>Reg No:</strong> 238012104244</p>
+        </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="rtgs-card">
+        <h3>Payment Details</h3>
+
+        <form id="rtgsForm">
+            <div class="form-row">
+                <label>Remitter Bank Name & Branch *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-row">
+                <label>Account Holder Name *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-row">
+                <label>Contact Number *</label>
+                <input type="tel" required>
+            </div>
+
+            <div class="form-row">
+                <label>Transaction Date *</label>
+                <input type="date" required>
+            </div>
+
+            <div class="form-row">
+                <label>Amount *</label>
+                <input type="number" required>
+            </div>
+
+            <div class="form-row">
+                <label>UTR / Reference Number *</label>
+                <input type="text" required>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- HISTORY -->
+    <div class="rtgs-card">
+        <h3>Application History</h3>
+
+        <table class="history-table">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Account Holder</th>
+                    <th>Amount</th>
+                    <th>Bank</th>
+                    <th>UTR</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>02.01.2024</td>
+                    <td>SHREYAM SHU</td>
+                    <td>₹24350</td>
+                    <td>BURDWAN CENTRAL COOP BANK</td>
+                    <td>BUCBR520240102</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="rtgs.js"></script>
+</body>
+</html>
